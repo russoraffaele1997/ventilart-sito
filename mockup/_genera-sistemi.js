@@ -218,7 +218,7 @@ const SISTEMI = [
       ["Manutenzione", "Praticamente nessuna"],
     ],
     qualita: [
-      ["Finiture", "Effetto pietra, cemento, marmo, legno, metallo e tinta unita, opache o lucide. Si possono abbinare formati diversi sulla stessa facciata."],
+      ["Finiture", "Effetto pietra, marmo, cemento, resina e tinta unita, opache o lucide. Si possono abbinare formati diversi sulla stessa facciata."],
       ["Lastre di progetto", "Oltre ai moduli standard si lavora su grandi lastre su misura, come le lastre retinate 270 × 180 cm effetto travertino di Palazzo Rue."],
       ["Sostenibilità", "Il gres è un materiale minerale, inerte e durevole; esistono lastre composte interamente da materiali riciclati e riciclabili."],
     ],

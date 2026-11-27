@@ -1,7 +1,7 @@
 // Genera le 4 tavole della stratigrafia del fibrocemento (in mockup/_stratigrafie/).
 // Schema dei sistemi preso dalle guide di posa EQUITONE (Planning & Application Guide UK) e Swisspearl (DIM):
 //  - a vista, alluminio: staffe a L con taglio termico, profilo a T dietro il giunto verticale tra due pannelli,
-//    profilo a L intermedio al centro del pannello, rivetti a testa larga (punti fissi e scorrevoli);
+//    profilo a T intermedio al centro del pannello, rivetti a testa larga (punti fissi e scorrevoli);
 //  - sistema a omega: profili omega in lamiera zincata fissati direttamente alla muratura (niente staffe né T), rivetti inox;
 //  - a scomparsa: profili verticali + profili orizzontali di aggancio; ganci (agraffe) fissati sul retro del
 //    pannello con tasselli a sottosquadro, che si appendono ai profili orizzontali.
@@ -132,8 +132,8 @@ const TESTI = {
   staffaAlu: L("Staffe", "#bfc6cd", "Staffe a L in alluminio con piastra di taglio termico (in rosso), fissate alla muratura con tasselli. Le staffe di portata reggono peso e vento, quelle di controvento solo il vento: di solito una di portata ogni tre."),
   staffaZinc: L("Staffa", "#bfc6cd", "Staffa a L fissata alla muratura con tassello e separatore termico (in rosso). Su ogni profilo una staffa è punto fisso, le altre lo lasciano scorrere."),
   profT: L("Profilo a T", "#d3d9de", "Montante verticale in alluminio dietro il giunto tra due pannelli: ogni pannello si fissa sulla sua metà dell’ala."),
-  profL: L("Profilo a L", "#d3d9de", "Montante intermedio in alluminio, al centro del pannello."),
-  profTclip: L("Profili verticali a T e a L", "#d3d9de", "Montanti in alluminio fissati alle staffe: sono il primo strato della sottostruttura e reggono i profili orizzontali."),
+  profL: L("Profilo a T intermedio", "#d3d9de", "Montante intermedio in alluminio, al centro del pannello."),
+  profTclip: L("Profili verticali a T", "#d3d9de", "Montanti in alluminio fissati alle staffe: sono il primo strato della sottostruttura e reggono i profili orizzontali."),
   profO: L("Profilo omega", "#bcc3c8", "Montante a cappello in acciaio zincato dietro il giunto tra due pannelli: la parte larga (almeno 100 mm) fa da appoggio a tutti e due."),
   profZ: L("Profilo a Z", "#bcc3c8", "Montante intermedio in acciaio zincato, al centro del pannello."),
   profOclip: L("Profilo omega", "#bcc3c8", "Montante a cappello in acciaio zincato, fissato alle staffe. Regge i profili orizzontali."),
@@ -150,7 +150,7 @@ const NOTA = "Schema non in scala, secondo le guide di posa dei produttori di pa
 // --- le 4 varianti --------------------------------------------------------------------------------------------
 function variante({ file, titolo, sist, fissaggio }) {
   const omega = sist === "omega", clips = fissaggio === "clips";
-  const profili = clips ? (omega ? ["omega", "omega"] : ["T", "L"]) : (omega ? ["omega", "Z"] : ["T", "L"]);
+  const profili = clips ? (omega ? ["omega", "omega"] : ["T", "T"]) : (omega ? ["omega", "Z"] : ["T", "T"]);
   const col = omega ? ZINC : ALU;
   const b = base(profili, col);
   const H = 300, sp = 12, bx = [-165, 1015];
@@ -170,7 +170,7 @@ function variante({ file, titolo, sist, fissaggio }) {
     const giunto = omega ? 234 + 53.4 : 234;
     const A = [giunto + 5, 858], B = [40, giunto - 5];
     for (const X of [B, A]) fig += scatola(X, [0, H], [zB, zB + sp], FIBRO) + grana(X[0], X[1], 0, H, zB + sp);
-    const linee = omega ? [giunto - 25, giunto + 25, 642.4] : [giunto - 18, giunto + 18, 647.4];
+    const linee = omega ? [giunto - 25, giunto + 25, 642.4] : [giunto - 18, giunto + 18, 642];
     for (const x of linee) for (const y of [45, 150, 255]) fig += rivetto(x, y, zB + sp + 0.5);
     legenda.push(omega ? TESTI.rivInox : TESTI.rivAlu, TESTI.panRiv);
     rich.push([P(linee[2], 150, zB + sp), bx[1]], [P(800, 20, zB + sp), bx[1]]);
@@ -193,10 +193,10 @@ function variante({ file, titolo, sist, fissaggio }) {
   if (!clips) {
     const y0 = YA - sp * K, g = omega ? 230 + 42.4 : 230;
     sez += rect(30, y0, g - 5 - 30, sp * K, "#8e9396") + rect(g + 5, y0, 710 - g - 5, sp * K, "#8e9396");
-    for (const c of omega ? [g - 20, g + 20, 604] : [g - 18, g + 18, 612]) sez += rivS(c, y0);
-    et.push([[690, y0 + 4.8], 22, "Pannello in fibrocemento"], [[612, y0 - 1.2], 40, "Rivetto"], [[g, y0 + 4.8], 58, "Giunto aperto"],
+    for (const c of omega ? [g - 20, g + 20, 604] : [g - 18, g + 18, 608]) sez += rivS(c, y0);
+    et.push([[690, y0 + 4.8], 22, "Pannello in fibrocemento"], [[608, y0 - 1.2], 40, "Rivetto"], [[g, y0 + 4.8], 58, "Giunto aperto"],
       [[omega ? g + 40 : 231.6, omega ? YA + 1.2 : 90], 76, omega ? "Profilo omega" : "Profilo a T"],
-      [[omega ? 605 : 615, YA + 1.2], 94, omega ? "Profilo a Z" : "Profilo a L"]);
+      [[omega ? 605 : 605, YA + 1.2], 94, omega ? "Profilo a Z" : "Profilo a T intermedio"]);
   } else {
     const yB = YA - 24 * K, y0 = yB - sp * K;
     sez += rect(30, YA - 2.4, 680, 2.4, f) + rect(30, YA - 14 * K, 680, 2.4, f);       // profilo orizzontale (piatto e labbro)
@@ -223,7 +223,7 @@ ${legenda.map(([t, c, p], i) => `  <li><span class="n">${i + 1}</span><div><h2>$
   console.log("scritta", file, "-", legenda.length, "voci,", rich.length, "numeri");
 }
 
-variante({ file: "fibrocemento-T-rivetti.html", titolo: "Fibrocemento rivettato su profili a T e a L in alluminio", sist: "T", fissaggio: "rivetti" });
+variante({ file: "fibrocemento-T-rivetti.html", titolo: "Fibrocemento rivettato su profili a T in alluminio", sist: "T", fissaggio: "rivetti" });
 variante({ file: "fibrocemento-T-clips.html", titolo: "Fibrocemento con ganci a scomparsa su profili a T", sist: "T", fissaggio: "clips" });
 // --- sistema a omega: niente staffe e niente profili a T, gli omega sono fissati direttamente alla muratura ---
 // Muratura e profili omega sono quelli della tavola del ceramico a omega (alette verso l'esterno, faccia a z = 78).
@@ -306,8 +306,8 @@ ${legenda.map(([t, c, p], i) => `  <li><span class="n">${i + 1}</span><div><h2>$
 varianteOmega({ file: "fibrocemento-omega-rivetti.html", titolo: "Fibrocemento rivettato su profili omega fissati alla muratura", fissaggio: "rivetti" });
 varianteOmega({ file: "fibrocemento-omega-clips.html", titolo: "Fibrocemento con clips a scomparsa su profili omega fissati alla muratura", fissaggio: "clips" });
 
-// --- CERAMICO con graffe a vista ("manine"): schema dei sistemi a graffe su profili verticali a T e a L ---------
-// Staffe a L con taglio termico (di portata e di controvento), profilo a T dietro il giunto verticale, profilo a L
+// --- CERAMICO con graffe a vista ("manine"): schema dei sistemi a graffe su profili verticali a T ---------
+// Staffe a L con taglio termico (di portata e di controvento), profilo a T dietro il giunto verticale, profilo a T
 // intermedio, graffe in inox verniciate nel colore della lastra fissate ai profili nelle fughe orizzontali.
 const CERAMICA = { fronte: "#e7e0d1", sopra: "#f3eee4", lato: "#c2b8a4" };
 const GRAFFA = { fronte: "#cfc5b0", sopra: "#e6dfcf", lato: "#a99f8a" };
@@ -357,30 +357,30 @@ function dettaglioGraffa(cx, cy, r, verso) {
   return s;
 }
 (function tavolaGraffe() {
-  const b = base(["T", "L"], ALU);
+  const b = base(["T", "T"], ALU);
   const zL = ZF + 2, sp = 9, bx = [-165, 1015];
   let fig = b.corpo;
   // lastre: fila bassa (due lastre con giunto sul profilo a T) e una lastra della fila sopra, a destra
   const lastre = [[[40, 229], [0, 240]], [[239, 858], [0, 240]], [[40, 229], [250, 330]], [[239, 858], [250, 420]]];
-  // graffe: 4 asolette all'incrocio delle fughe (profilo a T), 2 sul profilo intermedio a L
-  const G = [[234, 240, 26, [-20, 20], true], [647.4, 240, 20, [0], true]];
+  // graffe: 4 asolette all'incrocio delle fughe (profilo a T), 2 sul profilo intermedio a T
+  const G = [[234, 240, 26, [-20, 20], true], [624, 240, 20, [0], true]];
   for (const [cx, yf, larga] of G) fig += graffaCorpo(cx, yf, larga, zL, sp);
   for (const [X, Y] of lastre) fig += scatola(X, Y, [zL, zL + sp], CERAMICA) + granaCeramica(X[0], X[1], Y[0], Y[1], zL + sp);
   for (const [cx, yf, , ganci, sopra] of G) fig += graffaAsolette(cx, yf, ganci, zL, sp, sopra);
   fig += dettaglioGraffa(-95, -840, 82, P(234, 245, zL + sp));
   const rich = [[[62.4, -202.0], bx[0]], [[800.8, -608.6], bx[1]], [[261.3, -583.0], bx[0]], [P(215, 520, ZF), bx[0]],
-    [P(660, 470, ZF), bx[1]], [P(647.4, 243, zL + sp + 1.2), bx[1]], [P(800, 20, zL + sp), bx[1]]];
+    [P(645, 470, ZF), bx[1]], [P(624, 243, zL + sp + 1.2), bx[1]], [P(800, 20, zL + sp), bx[1]]];
   fig += rich.map(([p, x], i) => richiamo(i + 1, p, x)).join("");
   const legenda = [
     TESTI.murat, TESTI.lana,
     L("Staffa", "#bfc6cd", "Staffa a L in alluminio con taglio termico (in rosso) contro la muratura, fissata con tassello. Le staffe di portata reggono peso e vento, quelle di controvento solo il vento: di solito una di portata ogni tre."),
     L("Profilo a T", "#d3d9de", "Montante verticale in alluminio dietro il giunto verticale tra due lastre."),
-    L("Profilo a L", "#d3d9de", "Montante intermedio in alluminio, al centro della lastra."),
+    L("Profilo a T intermedio", "#d3d9de", "Montante intermedio in alluminio, al centro della lastra."),
     L("Graffe a vista", "#cfc5b0", "Graffe in acciaio inox fissate ai profili nelle fughe orizzontali, nascoste dietro le lastre: in vista restano solo le piccole asolette sul bordo, verniciate nel colore delle lastre. Ogni graffa regge il bordo basso della lastra sopra e trattiene quello alto della lastra sotto: quattro asolette all’incrocio delle fughe, due sui profili intermedi."),
     L("Lastra ceramica", "#e7e0d1", "Lastra sottile (da 6 a 9 mm) appoggiata ai profili e tenuta solo dalle graffe sui bordi, senza fori e senza colla. Dietro resta l’intercapedine ventilata."),
   ];
   const nota = "Schema non in scala, secondo le schede dei sistemi a graffe a vista. Profili, interassi e numero delle graffe si definiscono in progetto con il calcolo della sottostruttura.";
-  const titolo = "Lastre ceramiche con graffe a vista su profili a T e a L";
+  const titolo = "Lastre ceramiche con graffe a vista su profili a T";
   const html = `<title>${titolo}</title>
 <!-- Tavola generata da mockup/_genera-tavole-fibro.js: non modificarla a mano -->
 <h1>${titolo}</h1>
@@ -413,12 +413,12 @@ ${legenda.map(([t, c, p], i) => `  <li><span class="n">${i + 1}</span><div><h2>$
 const NOTA_CER = "Schema non in scala, secondo le schede dei sistemi di sottostruttura per facciate ventilate. Profili, interassi e fissaggi si definiscono in progetto con il calcolo della sottostruttura.";
 const TESTI_CER = {
   profT: L("Profilo a T", "#d3d9de", "Montante verticale in alluminio dietro il giunto verticale tra due lastre."),
-  profL: L("Profilo a L", "#d3d9de", "Montante intermedio in alluminio, al centro della lastra."),
+  profL: L("Profilo a T intermedio", "#d3d9de", "Montante intermedio in alluminio, al centro della lastra."),
 };
 
-// P1: sottostruttura verticale a T e a L, lastra incollata con biadesivo e silicone strutturale
+// P1: sottostruttura verticale a T, lastra incollata con biadesivo e silicone strutturale
 (function ceramicoP1() {
-  const b = base(["T", "L"], ALU);
+  const b = base(["T", "T"], ALU);
   const bx = [-165, 1015];
   let fig = b.corpo;
   const BIA = { lato: "#c9ccc8", fronte: "#eef0ec", sopra: "#fafbf8" }, SIL = { lato: "#1c1d1f", fronte: "#2f3134", sopra: "#55595e" };
@@ -426,23 +426,23 @@ const TESTI_CER = {
     ? scatola([c + 27, c + 34], y, [ZF, ZF + 14], BIA) + scatola([c + 10, c + 24], y, [ZF, ZF + 14], SIL) +
       scatola([c - 24, c - 10], y, [ZF, ZF + 14], SIL) + scatola([c - 34, c - 27], y, [ZF, ZF + 14], BIA)
     : scatola([c + 38, c + 45], y, [ZF, ZF + 14], BIA) + scatola([c + 14, c + 30], y, [ZF, ZF + 14], SIL);
-  fig += cordoni(624, "L", [0, 595.2]) + cordoni(234, "T", [0, 595.2]);
+  fig += cordoni(624, "T", [0, 595.2]) + cordoni(234, "T", [0, 595.2]);
   // lastra come nella tavola originale (stesse misure), incollata sui cordoni
   const X = [436.8, 858], Y = [0, 396.8], z0 = ZF + 14;
   fig += scatola(X, Y, [z0, z0 + 30], CERAMICA) + granaCeramica(X[0], X[1], Y[0], Y[1], z0 + 30);
   const rich = [[[62.4, -202.0], bx[0]], [[800.8, -608.6], bx[1]], [[261.3, -583.0], bx[0]], [[305.2, -468.0], bx[0]],
-    [P(655, 450, ZF), bx[1]], [P(203, 330, ZF + 14), bx[0]], [P(217, 120, ZF + 14), bx[0]], [P(800, 60, z0 + 30), bx[1]]];
+    [P(645, 450, ZF), bx[1]], [P(203, 330, ZF + 14), bx[0]], [P(217, 120, ZF + 14), bx[0]], [P(800, 60, z0 + 30), bx[1]]];
   fig += rich.map(([p, x], i) => richiamo(i + 1, p, x)).join("");
   const legenda = [TESTI.murat, TESTI.lana, TESTI.staffaAlu, TESTI_CER.profT, TESTI_CER.profL,
     L("Biadesivo", "#eef0ec", "Nastro continuo sul bordo dei profili. Fissa lo spessore dell’incollaggio e tiene ferma la lastra mentre il silicone indurisce."),
     L("Silicone strutturale", "#2f3134", "Cordolo continuo affiancato al biadesivo, sullo stesso spessore. Trasmette il peso della lastra senza fissaggi a vista."),
     L("Lastra ceramica", "#e7e0d1", "Incollata sui profili: in facciata non si vede nessun fissaggio. Dietro resta l’intercapedine ventilata.")];
-  scriviTavola("ceramico-T-incollata.html", "Lastre ceramiche incollate su profili a T e a L", b, fig, legenda, NOTA_CER);
+  scriviTavola("ceramico-T-incollata.html", "Lastre ceramiche incollate su profili a T", b, fig, legenda, NOTA_CER);
 })();
 
-// P4: doppio strato (montanti verticali a T e a L + profili orizzontali a C), ganci a scomparsa sul retro della lastra
+// P4: doppio strato (montanti verticali a T + profili orizzontali a C), ganci a scomparsa sul retro della lastra
 (function ceramicoP4() {
-  const b = base(["T", "L"], ALU);
+  const b = base(["T", "T"], ALU);
   const bx = [-165, 1015], sp = 10, zB = ZF + DC + 5, H = 300;
   let fig = b.corpo + profiloC(480, ALU) + profiloC(236, ALU);
   const lastre = [[[40, 445], [0, H]], [[455, 858], [0, H]]];
