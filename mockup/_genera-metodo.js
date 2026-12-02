@@ -71,7 +71,6 @@ const FASI = [
     id: "installazione", titolo: "Installazione della facciata",
     testo: "Le nostre squadre eseguono il tracciamento, il montaggio della sottostruttura e la posa del rivestimento con il sistema di fissaggio previsto, nel rispetto di punti fissi, giunti di dilatazione e intercapedine di ventilazione.",
     voci: ["Tracciamento del reticolo di riferimento", "Montaggio della sottostruttura", "Posa del rivestimento", "Controllo di allineamenti, fughe e planarità"],
-    foto: [["progetti/san-rocco-casoria-staffe.jpg", "Staffe fissate alla muratura"], ["progetti/don-milani-parete-posa.jpg", "Posa del rivestimento"]],
   },
   {
     id: "consegna", titolo: "Consegna e documentazione",
