@@ -6,6 +6,11 @@ Foto provvisorie, da sostituire con foto dei cantieri Ventilàrt quando ci saran
 
 | File | Dove è usata | Fonte |
 |---|---|---|
+| hero-mano-travertino.jpg | Foto in alto nella home | Foto di Raffaele Russo (sua, confermato il 14/12/2026) |
+| montaggio-secco-sottostruttura.jpg | Home | Foto di Raffaele Russo (sua, confermato il 14/12/2026) |
+| sostituibilita-lastre-ceramiche.jpg | Home | Foto di Raffaele Russo (sua, confermato il 14/12/2026) |
+| rivestimento-ceramico-gres.jpg, progetti/palazzo-rue-casoria-spigolo-balconi.jpg | Copertina ceramico; home "Consegna" | Foto del cantiere Palazzo Rue (Casoria), dalla cartella del cantiere, 02/12/2026 |
+| progettazione-facciata.jpg | Home "Progetto" | Immagine generata con l'intelligenza artificiale (Canva), didascalia "Immagine illustrativa" |
 | hero-legno.jpg | Foto in alto (scorrimento), legno | Foto di Raffaele Russo (sua, nessun permesso da chiedere) |
 | progetti/barbuti-san-leucio-*.jpg (4 foto) | Progetto "Le Sete di San Leucio" (Barbuti S.p.A.) | Foto di cantiere Ventilàrt, inviate da Raffaele Russo il 26/10/2026. Ridotte per il web, dati GPS/EXIF tolti, targa dell'auto sfocata. Si vedono i volti della squadra: serve il consenso delle persone ritratte. |
 | progetti/san-rocco-casoria-*.jpg (7 immagini) | Progetto "Residenze in via San Rocco" (Casoria, per CRG) | Inviate da Raffaele Russo il 26/10/2026: 4 foto di cantiere Ventilàrt, 2 render e 1 tavola dei prospetti del progetto architettonico. Ridotte per il web. Render e prospetti sono di Raffaele Russo (confermato il 26/10/2026): nessun permesso esterno necessario. Lavoro in fase di completamento. |
