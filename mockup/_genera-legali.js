@@ -26,11 +26,11 @@ const CSS = `  /* pagine legali */
   .legale .agg{margin-top:50px;font-size:14px;color:var(--tenue)}
   @media (max-width:900px){ .lh{padding:80px 0 60px} .legale{padding:60px 0 80px} }
 `;
-const AGG = "Ultimo aggiornamento: novembre 2026.";
+const AGG = "Ultimo aggiornamento: dicembre 2026.";
 
 const PRIVACY = `
 <h2>Titolare del trattamento</h2>
-<p>Ventilàrt S.r.l., Via Padula 19, 80026 Casoria (NA), P.IVA e codice fiscale 11200091210. Email <a href="mailto:ventilart@ventilart.it">ventilart@ventilart.it</a>, telefono <a href="tel:+393793016458">379 301 6458</a>, PEC <a href="mailto:ventilart@pec.ventilart.it">ventilart@pec.ventilart.it</a>.</p>
+<p>Ventilàrt S.r.l., Via Padula 19, 80026 Casoria (NA), P.IVA, codice fiscale e numero di iscrizione al Registro Imprese di Napoli 11200091210. Email <a href="mailto:ventilart@ventilart.it">ventilart@ventilart.it</a>, telefono <a href="tel:+393793016458">379 301 6458</a>, PEC <a href="mailto:ventilart@pec.ventilart.it">ventilart@pec.ventilart.it</a>.</p>
 
 <h2>Quali dati trattiamo</h2>
 <ul>
@@ -49,7 +49,10 @@ const PRIVACY = `
 <p>I dati delle richieste sono conservati per il tempo necessario a gestirle e, se ne nasce un rapporto di lavoro, per la durata prevista dagli obblighi di legge. I dati tecnici di navigazione sono conservati dal fornitore di hosting per il tempo strettamente necessario.</p>
 
 <h2>A chi li comunichiamo</h2>
-<p>I dati non vengono venduti né diffusi. Possono essere trattati da fornitori che ci supportano, come il servizio di hosting del sito e quello di posta elettronica, nominati se necessario responsabili del trattamento. Il sito carica i caratteri tipografici dal servizio Google Fonts: per farlo il tuo browser contatta i server di Google, che ricevono il tuo indirizzo IP.</p>
+<p>I dati non vengono venduti né diffusi. Possono essere trattati da fornitori che ci supportano, nominati responsabili del trattamento: il servizio di hosting del sito (Vercel Inc., con sede negli Stati Uniti) e il servizio di posta elettronica (Aruba S.p.A., Italia).</p>
+
+<h2>Trasferimento dei dati fuori dall’Unione europea</h2>
+<p>Il fornitore di hosting Vercel Inc. ha sede negli Stati Uniti. Il trasferimento dei dati tecnici di navigazione avviene sulla base della decisione di adeguatezza della Commissione europea relativa al Data Privacy Framework UE-USA, a cui Vercel aderisce (art. 45 GDPR), e delle clausole contrattuali standard approvate dalla Commissione europea (art. 46 GDPR). I caratteri tipografici del sito sono ospitati sul nostro server: la navigazione non contatta servizi di terze parti.</p>
 
 <h2>I tuoi diritti</h2>
 <p>Puoi chiedere in ogni momento l’accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità e opporti al trattamento (artt. 15–22 GDPR), scrivendo a <a href="mailto:ventilart@ventilart.it">ventilart@ventilart.it</a>. Hai anche diritto di proporre reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>).</p>
@@ -66,7 +69,7 @@ const COOKIE = `
 <p>Il sito salva solo un’informazione tecnica nella memoria di sessione del tuo browser (<i>sessionStorage</i>), per non ripetere l’animazione di apertura a ogni pagina durante la stessa visita. Non contiene dati personali, non viene inviata a noi né a terzi e si cancella da sola quando chiudi la scheda del browser.</p>
 
 <h2>Servizi di terze parti</h2>
-<p>Il sito carica i caratteri tipografici da Google Fonts. Google Fonts non imposta cookie, ma per fornire i caratteri il tuo browser contatta i server di Google, che ricevono il tuo indirizzo IP. I link esterni presenti sul sito (Google Maps, WhatsApp) si aprono solo se li clicchi: da quel momento valgono le regole di quei servizi.</p>
+<p>Il sito non carica contenuti da servizi di terze parti: anche i caratteri tipografici sono ospitati sul nostro server. I link esterni presenti sul sito (Google Maps, WhatsApp) si aprono solo se li clicchi: da quel momento valgono le regole di quei servizi.</p>
 
 <h2>Come gestire i cookie</h2>
 <p>Puoi in ogni momento controllare e cancellare cookie e dati dei siti dalle impostazioni del tuo browser.</p>
