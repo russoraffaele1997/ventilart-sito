@@ -8,7 +8,11 @@ const fs = require("fs");
 const path = require("path");
 const DIR = __dirname;
 const SITO = "https://www.ventilart.it";
-const articoli = require("./_articoli.js").slice().sort((a, b) => b.data.localeCompare(a.data));
+// bozza: true = NON va online: si scrive in mockup/_bozze/ (fuori da pubblica.sh) e si crea una copia
+// da leggere sul Desktop. Si toglie "bozza" solo dopo l'ok di Raffaele.
+const tutti = require("./_articoli.js").slice().sort((a, b) => b.data.localeCompare(a.data));
+const articoli = tutti.filter((a) => !a.bozza);
+const DESKTOP = "C:/Users/raffa/Desktop/Ventilart/04_MARKETING/Bozze blog";
 
 const modello = fs.readFileSync(path.join(DIR, "chi-siamo.html"), "utf8");
 const iCss = modello.indexOf("  /* pagina chi siamo");
@@ -49,6 +53,8 @@ const CSS = `  /* pagina blog */
   .art-testa .meta{margin-top:22px;font-size:14px;color:rgba(255,255,255,.65)}
   .art-foto{max-width:1100px;margin:0 auto;padding:0 40px;transform:translateY(-1px)}
   .art-foto img{aspect-ratio:16/8;height:auto}
+  .art-foto{position:relative}
+  .didasc{position:absolute;right:46px;bottom:4px;font-size:9px;letter-spacing:.04em;color:rgba(255,255,255,.55)}
   .art{max-width:760px;margin:0 auto;padding:60px 40px 40px}
   .breve{background:var(--carta);border-left:4px solid var(--rosso);padding:24px 28px;margin-bottom:44px}
   .breve b{display:block;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--rosso);margin-bottom:8px}
@@ -57,6 +63,10 @@ const CSS = `  /* pagina blog */
   .art p{margin-bottom:16px}
   .art ul,.art ol{margin:0 0 18px 22px}
   .art li{margin-bottom:10px;padding-left:4px}
+  .art table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;line-height:1.45}
+  .art th,.art td{border-bottom:1px solid var(--linea);padding:10px 12px;text-align:left;vertical-align:top}
+  .art th{background:var(--carta);font-weight:500}
+  .art .tab{overflow-x:auto}
   .faq{max-width:760px;margin:0 auto;padding:10px 40px 80px}
   .faq h2{font-size:clamp(24px,2.4vw,32px);font-weight:400;margin-bottom:18px}
   .faq details{border-top:1px solid var(--linea);padding:18px 0}
@@ -146,8 +156,10 @@ fs.writeFileSync(path.join(DIR, "blog.html"),
 
 // ---------- ARTICOLI ----------
 fs.mkdirSync(path.join(DIR, "blog"), { recursive: true });
+fs.mkdirSync(path.join(DIR, "_bozze"), { recursive: true });
+for (const f of fs.readdirSync(path.join(DIR, "_bozze"))) if (f.endsWith(".html")) fs.unlinkSync(path.join(DIR, "_bozze", f));
 for (const f of fs.readdirSync(path.join(DIR, "blog"))) if (f.endsWith(".html")) fs.unlinkSync(path.join(DIR, "blog", f));
-for (const a of articoli) {
+for (const a of tutti) {
   if (a.descrizione.length > 165) console.warn(`attenzione: descrizione lunga (${a.descrizione.length}) in ${a.slug}`);
   const url = `${SITO}/blog/${a.slug}`;
   const dati = [
@@ -171,10 +183,10 @@ for (const a of articoli) {
     <p class="meta"><time datetime="${a.data}">${dataIt(a.data)}</time> · ${esc(a.categoria)} · Ventilàrt</p>
   </div>
 </section>
-<div class="art-foto"><img src="../assets/foto/${a.foto}" alt="${esc(a.alt)}"></div>
+<div class="art-foto"><img src="../assets/foto/${a.foto}" alt="${esc(a.alt)}">${a.didascalia ? `<p class="didasc">${esc(a.didascalia)}</p>` : ""}</div>
 <div class="art">
   <div class="breve"><b>In breve</b><p>${esc(a.breve)}</p></div>
-  ${a.corpo.trim()}
+  ${a.corpo.trim().replace(/<table>/g, "<div class=\"tab\"><table>").replace(/<\/table>/g, "</table></div>")}
 </div>
 <section class="faq">
   <h2>Domande frequenti</h2>
@@ -194,7 +206,19 @@ ${altri.length ? `<!-- ALTRI ARTICOLI -->
 
 ` : ""}`;
   const pagina = testata(`${a.titolo} — Ventilàrt`, a.descrizione, `/blog/${a.slug}`, a.foto, dati) + corpo + cta + fondo;
-  fs.writeFileSync(path.join(DIR, "blog", `${a.slug}.html`), unLivelloSu(pagina));
+  const html = unLivelloSu(pagina);
+  if (!a.bozza) { fs.writeFileSync(path.join(DIR, "blog", `${a.slug}.html`), html); }
+  else {
+    fs.writeFileSync(path.join(DIR, "_bozze", `${a.slug}.html`), html);
+    // copia da leggere: immagini e caratteri dentro il file, avviso BOZZA in alto
+    const dentro = html.replace(/(src="|url\(")\.\.\/\.\.\/(assets\/[^"]+)"/g, (m, pre, p) => {
+      const file = path.join(DIR, "..", p); if (!fs.existsSync(file)) return m;
+      const ext = path.extname(file).slice(1); const tipo = { jpg: "image/jpeg", png: "image/png", svg: "image/svg+xml", woff2: "font/woff2" }[ext];
+      return pre + "data:" + tipo + ";base64," + fs.readFileSync(file).toString("base64") + '"';
+    }).replace(/<body([^>]*)>/, '<body$1><div style="background:#d7202b;color:#fff;text-align:center;padding:10px;font:600 15px Jost,sans-serif">BOZZA — non pubblicata. Da approvare.</div>');
+    fs.mkdirSync(DESKTOP, { recursive: true });
+    fs.writeFileSync(path.join(DESKTOP, `${a.slug}.html`), dentro);
+  }
   if (testo(a.corpo).length < 1500) console.warn(`attenzione: articolo corto: ${a.slug}`);
 }
-console.log(`scritti blog.html e ${articoli.length} articoli in mockup/blog/`);
+console.log(`scritti blog.html, ${articoli.length} articoli online e ${tutti.length - articoli.length} bozze`);

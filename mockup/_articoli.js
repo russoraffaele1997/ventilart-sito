@@ -187,180 +187,235 @@ module.exports = [
   },
   {
     slug: "vantaggi-facciata-ventilata",
-    titolo: "I vantaggi della facciata ventilata: 8 motivi per sceglierla",
-    descrizione: "Comfort d’estate e d’inverno, meno umidità, protezione del muro, manutenzione semplice, durata ed estetica: gli 8 vantaggi principali della facciata ventilata.",
+    bozza: true,
+    titolo: "Facciata ventilata: 8 vantaggi concreti (e quando non conviene)",
+    descrizione: "I vantaggi reali della facciata ventilata spiegati semplici: comfort estivo, umidità, manutenzione, durata, estetica. E i casi in cui non è la scelta giusta.",
     data: "2026-12-28",
     categoria: "Guide",
     foto: "hero-gres.jpg",
     alt: "Edificio contemporaneo con facciata ventilata a lastre",
-    breve: "La facciata ventilata conviene perché unisce isolamento termico e protezione del muro in un solo sistema: migliora il comfort d’estate e d’inverno, aiuta la parete a restare asciutta, si monta a secco, si ripara lastra per lastra, dura a lungo e trasforma l’aspetto dell’edificio.",
+    breve: "La facciata ventilata conviene perché in un solo intervento isola l’edificio, protegge il muro da pioggia e sole e ne rinnova l’aspetto. Il vantaggio che la distingue da intonaco e cappotto è l’intercapedine d’aria: d’estate porta via parte del calore e tutto l’anno aiuta la parete a restare asciutta. Costa di più all’inizio, ma si ripara lastra per lastra e dura a lungo.",
     corpo: `
-<h2>1. Più fresco d’estate</h2>
-<p>Dietro il rivestimento l’aria si muove dal basso verso l’alto. Questo flusso porta via una parte del calore del sole prima che arrivi al muro: le stanze si scaldano meno e serve meno climatizzazione, soprattutto sulle pareti esposte a sud e a ovest.</p>
+<p>Chi deve rifare una facciata di solito parte da un problema preciso: intonaco che si stacca, stanze troppo calde d’estate, muffa negli angoli, un edificio che “sembra vecchio”. La facciata ventilata risponde a tutti e quattro insieme. Vediamo come, punto per punto, senza promesse esagerate.</p>
 
-<h2>2. Più caldo d’inverno</h2>
-<p>L’isolante è posato in modo continuo su tutta la parete, senza interruzioni. Si riducono le dispersioni di calore e i ponti termici, cioè i punti freddi dove si forma più facilmente condensa.</p>
+<h2>1. Perché d’estate la casa resta più fresca?</h2>
+<p>Perché il sole scalda il rivestimento, non il muro. Dietro le lastre l’aria calda sale ed esce dall’alto, richiamando aria più fresca dal basso: è l’<strong>effetto camino</strong>. Una parte del calore viene così portata via prima di arrivare alle stanze. Al Sud, dove il problema è spesso il caldo più del freddo, è il vantaggio che si sente di più.</p>
 
-<h2>3. Meno umidità, condensa e muffe</h2>
-<p>L’intercapedine ventilata aiuta il vapore che attraversa la parete a uscire e l’umidità ad asciugarsi. La pioggia battente si ferma sul rivestimento e non bagna né il muro né l’isolante.</p>
+<h2>2. E d’inverno?</h2>
+<p>D’inverno lavora l’isolante, posato <strong>in modo continuo</strong> su tutta la parete, compresi pilastri e travi. Si riducono le dispersioni e i ponti termici, cioè i punti freddi dove si forma la condensa.</p>
 
-<h2>4. Il muro è protetto</h2>
-<p>Sole, pioggia, sbalzi di temperatura e smog colpiscono il rivestimento, non la parete. Il muro dell’edificio lavora in condizioni più stabili e si conserva meglio nel tempo.</p>
+<h2>3. Perché si parla di “muro che respira”?</h2>
+<p>Perché il vapore che attraversa la parete trova l’intercapedine d’aria e viene portato via, invece di restare intrappolato. Intanto la pioggia battente si ferma sulle lastre. Risultato: parete più asciutta, meno condensa, meno muffe.</p>
 
-<h2>5. Montaggio a secco</h2>
-<p>Niente intonaci, rasature e tempi di asciugatura: staffe, montanti e lastre sono componenti industriali che si montano con precisione. Il cantiere dipende meno dal meteo e il risultato è più costante.</p>
+<h2>4. Il muro dura di più?</h2>
+<p>Sì, perché non è più esposto. Sole, pioggia, gelo e smog colpiscono il rivestimento, e la struttura lavora in condizioni più stabili.</p>
 
-<h2>6. Manutenzione semplice</h2>
-<p>Ogni lastra è fissata da sola alla sottostruttura. Se una si danneggia, si sostituisce solo quella, senza toccare il resto della facciata. Dietro il rivestimento si può anche ispezionare la parete.</p>
+<h2>5. Cosa vuol dire “montaggio a secco”?</h2>
+<p>Che non ci sono intonaci, rasature né tempi di asciugatura: staffe, montanti e lastre si avvitano, si agganciano o si incollano con sistemi industriali. Il cantiere dipende meno dal meteo e dall’abilità del singolo intonacatore, e il risultato è più regolare.</p>
 
-<h2>7. Lunga durata</h2>
-<p>I materiali del rivestimento (ceramica, fibrocemento, WPC, alluminio composito) sono pensati per stare all’esterno: resistono ai raggi del sole, all’acqua e agli sbalzi di temperatura e mantengono l’aspetto negli anni.</p>
+<h2>6. Se si rompe una lastra?</h2>
+<p>Si cambia <strong>solo quella</strong>. Ogni lastra è fissata da sola alla sottostruttura: niente rappezzi visibili come sull’intonaco.</p>
 
-<h2>8. Un edificio che cambia volto</h2>
-<p>Una riqualificazione con facciata ventilata cambia l’immagine dell’edificio: finiture effetto pietra, marmo, cemento, resina e tinta unita nella ceramica, effetto legno nel WPC, superfici metalliche nell’alluminio composito. Un edificio datato diventa contemporaneo e acquista valore.</p>
+<h2>7. Quanto dura?</h2>
+<p>I rivestimenti per facciata ventilata (ceramica, fibrocemento, WPC, alluminio composito) sono progettati per stare all’esterno per decenni, resistendo a raggi UV, acqua e sbalzi di temperatura. La durata reale dipende da materiale, progetto e qualità della posa.</p>
+
+<h2>8. Cambia davvero l’aspetto dell’edificio?</h2>
+<p>È spesso il motivo per cui la si sceglie. Con la ceramica si ottengono superfici effetto pietra, marmo, cemento, resina o tinta unita; con il WPC l’effetto legno; con l’alluminio composito superfici metalliche e forme nette. Un condominio anni ’70 può diventare un edificio contemporaneo.</p>
+
+<h2>Quando la facciata ventilata non conviene</h2>
+<ul>
+  <li><strong>Budget molto ridotto</strong> e obiettivo solo invernale: un cappotto tradizionale costa meno.</li>
+  <li><strong>Pochissimo spazio</strong> sul fronte (confini, marciapiedi stretti): il sistema aggiunge spessore.</li>
+  <li><strong>Muro molto degradato</strong> dove gli ancoraggi non tengono: va prima risanato il supporto.</li>
+</ul>
 
 <h2>In sintesi</h2>
-<p>La facciata ventilata non è solo un rivestimento: è un sistema che isola, protegge e rinnova. Per questo è sempre più scelta per condomìni, edifici pubblici, scuole, uffici e nuove costruzioni.</p>
+<table>
+  <tr><th>Problema</th><th>Cosa fa la facciata ventilata</th></tr>
+  <tr><td>Stanze calde d’estate</td><td>L’intercapedine porta via parte del calore</td></tr>
+  <tr><td>Dispersioni d’inverno</td><td>Isolante continuo, meno ponti termici</td></tr>
+  <tr><td>Umidità e muffe</td><td>Pioggia fermata dalle lastre, vapore smaltito</td></tr>
+  <tr><td>Intonaco che si stacca</td><td>Non c’è più intonaco esterno esposto</td></tr>
+  <tr><td>Edificio datato</td><td>Nuovo rivestimento, nuova immagine</td></tr>
+</table>
 `,
     faq: [
-      ["Qual è il vantaggio principale della facciata ventilata?", "Unire in un solo sistema isolamento termico, protezione del muro dagli agenti atmosferici e rinnovo estetico, con un comfort migliore soprattutto d’estate grazie all’intercapedine d’aria."],
-      ["La facciata ventilata fa risparmiare energia?", "Sì: l’isolante continuo riduce le dispersioni d’inverno e l’intercapedine ventilata riduce il calore che entra d’estate, quindi serve meno energia per riscaldare e raffrescare."],
-      ["La facciata ventilata va bene anche per edifici esistenti?", "Sì, è uno degli usi più frequenti: si ancora al muro esistente senza demolirlo, dopo aver verificato la tenuta degli ancoraggi."],
+      ["Qual è il vantaggio principale della facciata ventilata?", "L’intercapedine d’aria tra isolante e rivestimento: d’estate porta via parte del calore del sole e tutto l’anno aiuta la parete a restare asciutta. È ciò che la distingue da intonaco e cappotto."],
+      ["La facciata ventilata fa risparmiare in bolletta?", "Sì: l’isolante continuo riduce le dispersioni d’inverno e l’intercapedine riduce il calore che entra d’estate, quindi serve meno energia per riscaldare e raffrescare. Quanto si risparmia dipende dall’edificio e dallo spessore dell’isolante."],
+      ["Quali sono gli svantaggi della facciata ventilata?", "Costa di più di intonaco e cappotto all’inizio, aggiunge spessore alla facciata e richiede progettazione e posa specializzate."],
+      ["Si può fare su un edificio esistente?", "Sì, è uno degli usi più frequenti: si ancora al muro esistente senza demolirlo, dopo aver verificato la tenuta degli ancoraggi con la prova di estrazione."],
     ],
   },
   {
     slug: "facciata-ventilata-risparmio-energetico",
-    titolo: "Facciata ventilata e risparmio energetico: come lavora d’estate e d’inverno",
-    descrizione: "Come la facciata ventilata riduce i consumi: isolante continuo contro le dispersioni d’inverno, intercapedine d’aria contro il caldo d’estate, meno ponti termici.",
+    bozza: true,
+    titolo: "Facciata ventilata e risparmio energetico: come funziona d’estate e d’inverno",
+    descrizione: "Come la facciata ventilata riduce i consumi: l’effetto camino contro il caldo estivo, l’isolante continuo contro le dispersioni invernali. Spiegato semplice.",
     data: "2026-12-28",
     categoria: "Guide",
-    foto: "blog-strati-facciata.jpg",
-    alt: "Strati di una facciata ventilata con isolante e rivestimento",
-    breve: "La facciata ventilata fa risparmiare energia in due modi: d’inverno l’isolante posato in continuo sulla parete riduce le dispersioni di calore e i ponti termici; d’estate l’aria che scorre nell’intercapedine porta via parte del calore del sole prima che raggiunga il muro. Il risultato è una casa più stabile in temperatura tutto l’anno.",
+    foto: "facciata-ventilata-effetto-camino.jpg",
+    didascalia: "Immagine illustrativa",
+    alt: "Sezione di una facciata ventilata: muro, isolante, intercapedine d’aria, montanti e lastre ceramiche",
+    breve: "La facciata ventilata fa risparmiare energia in due modi. D’estate l’aria nell’intercapedine si scalda, sale ed esce dall’alto (effetto camino), portando via parte del calore del sole prima che arrivi al muro. D’inverno l’isolante, posato in continuo anche su pilastri e travi, riduce dispersioni e ponti termici. Il risultato è una casa più stabile in temperatura tutto l’anno.",
     corpo: `
-<h2>D’inverno: tenere il calore dentro</h2>
-<p>La maggior parte delle dispersioni di un edificio passa dalle pareti esterne. Nella facciata ventilata l’isolante si posa all’esterno della parete, in modo continuo, e copre anche i punti critici come pilastri, travi e solette.</p>
+<p>Quando si parla di risparmio energetico si pensa quasi sempre al riscaldamento. Ma in Campania, come in tutto il Sud, una parte importante dei consumi arriva d’estate, dai condizionatori. La facciata ventilata è uno dei pochi interventi sull’involucro che lavora bene in <strong>entrambe le stagioni</strong>.</p>
+
+<h2>Cos’è l’effetto camino?</h2>
+<p>È il movimento naturale dell’aria dietro il rivestimento. Il sole scalda le lastre, l’aria nell’intercapedine si scalda a sua volta, diventa più leggera e sale, uscendo dall’alto. Dal basso entra aria più fresca. Questo ricambio continuo porta via una parte del calore prima che raggiunga isolante e muro.</p>
+
+<h2>Come lavora d’estate?</h2>
 <ul>
-  <li><strong>Meno dispersioni</strong>: il calore prodotto dall’impianto resta più a lungo dentro casa.</li>
-  <li><strong>Meno ponti termici</strong>: i punti freddi, dove si forma condensa e poi muffa, si riducono.</li>
-  <li><strong>Muro “caldo”</strong>: la parete resta dal lato caldo dell’isolante e accumula calore, rendendo la temperatura interna più stabile.</li>
+  <li>Il <strong>rivestimento fa da schermo</strong>: il muro non è colpito direttamente dal sole.</li>
+  <li>L’<strong>aria in movimento</strong> smaltisce parte del calore accumulato dalle lastre.</li>
+  <li>L’<strong>isolante</strong> rallenta il calore residuo.</li>
+</ul>
+<p>Le pareti esposte a sud e a ovest, quelle che d’estate “bollono” nel pomeriggio, sono quelle dove la differenza si sente di più.</p>
+
+<h2>Come lavora d’inverno?</h2>
+<ul>
+  <li>L’<strong>isolante continuo</strong> copre tutta la parete, compresi pilastri, travi e solette, che sono i punti da cui il calore scappa di più.</li>
+  <li>Si riducono i <strong>ponti termici</strong>: meno pareti fredde, meno condensa negli angoli.</li>
+  <li>Il muro resta dal lato caldo dell’isolante e <strong>accumula calore</strong>, rendendo la temperatura interna più stabile.</li>
 </ul>
 
-<h2>D’estate: fermare il caldo prima che entri</h2>
-<p>Il rivestimento fa da schermo al sole. L’aria nell’intercapedine si scalda, sale ed esce in alto, sostituita da aria più fresca che entra dal basso: è il cosiddetto <strong>effetto camino</strong>.</p>
+<h2>Facciata ventilata, cappotto e intonaco: cosa cambia per l’energia?</h2>
+<table>
+  <tr><th></th><th>Intonaco tradizionale</th><th>Cappotto termico</th><th>Facciata ventilata</th></tr>
+  <tr><td>Isolamento invernale</td><td>Scarso</td><td>Buono</td><td>Buono</td></tr>
+  <tr><td>Protezione dal caldo estivo</td><td>Scarsa</td><td>Media</td><td>Buona (effetto camino)</td></tr>
+  <tr><td>Gestione dell’umidità</td><td>Dipende dal muro</td><td>Richiede posa molto accurata</td><td>Buona (intercapedine ventilata)</td></tr>
+</table>
+<p>A parità di isolante, la differenza tra cappotto e facciata ventilata si vede soprattutto d’estate.</p>
+
+<h2>Da cosa dipende quanto si risparmia?</h2>
 <ul>
-  <li>Una parte del calore del sole viene portata via prima di raggiungere isolante e muro.</li>
-  <li>Le pareti esposte a sud e a ovest si scaldano meno nelle ore più calde.</li>
-  <li>Serve meno climatizzazione: un vantaggio importante nei climi caldi come quello del Sud Italia.</li>
+  <li><strong>Spessore e tipo di isolante</strong>, scelti nel progetto energetico.</li>
+  <li><strong>Zona climatica</strong>: nell’entroterra (Irpinia, Sannio) pesa di più l’inverno, sulla costa l’estate.</li>
+  <li><strong>Esposizione</strong> delle facciate e quantità di finestre.</li>
+  <li><strong>Stato di partenza</strong> dell’edificio: più è disperdente, più si guadagna.</li>
 </ul>
 
-<h2>Perché conta lo spessore dell’isolante</h2>
-<p>Le prestazioni invernali dipendono soprattutto dal tipo e dallo spessore dell’isolante, che si scelgono nel progetto energetico in base alla zona climatica e all’edificio. Nelle zone interne e più fredde lo spessore conta di più; sulla costa conta molto anche il comportamento estivo.</p>
-
-<h2>Comfort, non solo bolletta</h2>
-<p>Oltre ai consumi, cambia il comfort: pareti interne meno fredde d’inverno, stanze meno calde d’estate, meno differenze di temperatura tra una stanza e l’altra e meno rischio di condensa sugli angoli.</p>
+<h2>Falsi miti</h2>
+<ul>
+  <li><strong>“L’aria nell’intercapedine raffredda la casa d’inverno.”</strong> No: l’intercapedine è all’esterno dell’isolante, il calore della casa è trattenuto dall’isolante.</li>
+  <li><strong>“Serve solo al Nord.”</strong> Al contrario: al Sud il comfort estivo è uno dei motivi principali per sceglierla.</li>
+</ul>
 `,
     faq: [
-      ["La facciata ventilata isola d’estate?", "Sì: oltre all’isolante, l’aria che scorre nell’intercapedine porta via una parte del calore del sole prima che arrivi al muro, quindi le stanze si scaldano meno."],
-      ["Quanto isolante si mette in una facciata ventilata?", "Lo spessore si decide nel progetto energetico, in base alla zona climatica e all’edificio. Il sistema permette di usare spessori diversi senza cambiare il rivestimento."],
-      ["Cos’è l’effetto camino?", "È il movimento naturale dell’aria nell’intercapedine: l’aria scaldata dal sole sale ed esce in alto, mentre aria più fresca entra dal basso."],
+      ["La facciata ventilata isola anche d’estate?", "Sì: oltre all’isolante, l’aria che scorre nell’intercapedine porta via parte del calore del sole prima che arrivi al muro, quindi le stanze si scaldano meno."],
+      ["L’intercapedine d’aria fa perdere calore d’inverno?", "No: l’intercapedine si trova all’esterno dell’isolante. Il calore della casa è trattenuto dall’isolante, che resta asciutto e protetto."],
+      ["Quanto isolante si mette in una facciata ventilata?", "Lo spessore si decide nel progetto energetico, in base alla zona climatica e all’edificio. Il sistema permette spessori diversi senza cambiare il rivestimento."],
+      ["Cos’è l’effetto camino?", "È il movimento naturale dell’aria nell’intercapedine: l’aria scaldata dal sole sale ed esce in alto, mentre aria più fresca entra dal basso, portando via parte del calore."],
     ],
   },
   {
     slug: "facciata-ventilata-umidita-condensa",
-    titolo: "Facciata ventilata e umidità: come aiuta contro condensa e muffe",
-    descrizione: "Perché la facciata ventilata aiuta a ridurre umidità, condensa e muffe: intercapedine d’aria, isolante protetto dalla pioggia e meno ponti termici.",
+    bozza: true,
+    titolo: "Muffa e umidità sui muri: come aiuta la facciata ventilata",
+    descrizione: "Perché sui muri si formano condensa e muffa e come la facciata ventilata aiuta: pioggia fermata dalle lastre, vapore smaltito dall’intercapedine, meno punti freddi.",
     data: "2026-12-28",
     categoria: "Guide",
-    foto: "blog-cantiere-esistente.jpg",
-    alt: "Edificio esistente prima della riqualificazione della facciata",
-    breve: "La facciata ventilata aiuta contro l’umidità perché tiene la pioggia lontana dal muro, lascia uscire il vapore attraverso l’intercapedine d’aria e riduce i ponti termici dove si forma la condensa. La parete resta più asciutta e diminuisce il rischio di muffe e di intonaci che si sfogliano.",
+    foto: "facciata-ventilata-pioggia.jpg",
+    didascalia: "Immagine illustrativa",
+    alt: "Pioggia su una facciata ventilata in lastre ceramiche con l’intercapedine d’aria visibile nel giunto",
+    breve: "La facciata ventilata aiuta contro umidità e muffa perché agisce sulle tre cause più comuni: ferma la pioggia battente sulle lastre, lascia uscire il vapore della casa attraverso l’intercapedine d’aria e, con l’isolante continuo, riduce i punti freddi dove il vapore diventa condensa. Non risolve invece l’umidità che sale dal terreno, che va trattata alla base del muro.",
     corpo: `
-<h2>Da dove arriva l’umidità in una parete</h2>
-<ul>
-  <li><strong>Dall’esterno</strong>: pioggia battente, soprattutto sulle facciate più esposte al vento.</li>
-  <li><strong>Dall’interno</strong>: il vapore prodotto in casa (cucina, bagno, respirazione) attraversa i muri verso l’esterno.</li>
-  <li><strong>Dai punti freddi</strong>: dove la parete è più fredda (pilastri, travi, angoli) il vapore si trasforma in condensa.</li>
-</ul>
+<p>Macchie scure negli angoli, odore di chiuso, intonaco che si gonfia e si sfoglia all’esterno. Sono problemi diffusi, soprattutto negli edifici costruiti tra gli anni ’60 e ’90. Prima di capire come aiuta la facciata ventilata, conviene capire <strong>da dove arriva l’acqua</strong>.</p>
 
-<h2>Come risponde la facciata ventilata</h2>
+<h2>Da dove arriva l’umidità in un muro?</h2>
+<table>
+  <tr><th>Causa</th><th>Come si riconosce</th><th>La facciata ventilata aiuta?</th></tr>
+  <tr><td>Pioggia battente</td><td>Macchie sulle pareti più esposte, peggio dopo i temporali</td><td>Sì: le lastre fermano l’acqua</td></tr>
+  <tr><td>Condensa</td><td>Muffa negli angoli, dietro i mobili, vicino a pilastri e travi; peggio d’inverno</td><td>Sì: meno punti freddi e vapore smaltito</td></tr>
+  <tr><td>Risalita dal terreno</td><td>Macchie e sali nella parte bassa dei muri, al piano terra</td><td>Aiuta ad asciugare, ma va risolta alla base</td></tr>
+  <tr><td>Perdite di impianti</td><td>Macchie localizzate, anche d’estate</td><td>No: va riparato l’impianto</td></tr>
+</table>
+
+<h2>Perché si forma la condensa?</h2>
+<p>In casa produciamo vapore: cucinando, facendo la doccia, respirando. Quando l’aria umida incontra una superficie fredda, il vapore torna acqua. I punti più freddi di un muro non isolato sono pilastri, travi e angoli: è lì che compare la muffa.</p>
+
+<h2>Come risponde la facciata ventilata?</h2>
 <ol>
-  <li><strong>Il rivestimento ferma la pioggia</strong>: l’acqua battente si ferma sulle lastre e non arriva né al muro né all’isolante.</li>
-  <li><strong>L’intercapedine fa uscire il vapore</strong>: l’aria che scorre dietro il rivestimento porta via l’umidità che esce dalla parete, invece di intrappolarla.</li>
-  <li><strong>L’isolante continuo riduce i punti freddi</strong>: coprendo pilastri e travi, la parete interna resta più calda e la condensa si forma più difficilmente.</li>
+  <li><strong>Ferma la pioggia</strong>: l’acqua battente scorre sulle lastre e non arriva né al muro né all’isolante.</li>
+  <li><strong>Scalda i punti freddi</strong>: l’isolante continuo copre pilastri e travi, quindi le superfici interne restano più calde e la condensa si forma più difficilmente.</li>
+  <li><strong>Fa uscire il vapore</strong>: il vapore che attraversa la parete arriva nell’intercapedine e viene portato via dall’aria in movimento, invece di accumularsi.</li>
 </ol>
 
-<h2>Cosa cambia dentro casa</h2>
+<h2>Cosa cambia dentro casa?</h2>
 <ul>
-  <li>Meno macchie e muffe negli angoli e dietro i mobili.</li>
+  <li>Meno muffa negli angoli e dietro gli armadi.</li>
   <li>Pareti interne meno fredde al tatto d’inverno.</li>
-  <li>Aria più salubre e finiture interne che durano di più.</li>
+  <li>Pitture e finiture interne che durano di più.</li>
 </ul>
 
-<h2>Cosa cambia fuori</h2>
-<p>Con la facciata ventilata non ci sono più intonaci esterni esposti alle intemperie: niente intonaci che si gonfiano, si fessurano o si staccano per l’acqua e il gelo. Il muro lavora protetto.</p>
+<h2>E fuori?</h2>
+<p>Non c’è più un intonaco esterno esposto: niente intonaci che si gonfiano, si fessurano o si staccano per acqua e gelo. Il muro lavora protetto.</p>
 
-<h2>Quando l’umidità viene dal terreno</h2>
-<p>Se l’umidità sale dal terreno (umidità di risalita) va trattata alla base del muro con interventi specifici: la facciata ventilata aiuta l’asciugatura, ma il problema va risolto alla fonte. Per questo il sopralluogo viene prima del progetto.</p>
+<h2>Prima dell’intervento: cosa controllare</h2>
+<ul>
+  <li>Da dove arriva davvero l’umidità (vedi la tabella sopra).</li>
+  <li>Se c’è risalita dal terreno, va trattata alla base del muro.</li>
+  <li>Se la casa è poco aerata, conviene migliorare anche il ricambio d’aria interno.</li>
+</ul>
+<p>Per questo, prima del progetto, si fa sempre un sopralluogo.</p>
 `,
     faq: [
-      ["La facciata ventilata elimina la muffa?", "Riduce le cause più comuni (pareti fredde, condensa, pioggia battente) e aiuta il muro ad asciugarsi. Se la muffa dipende da altre cause, come l’umidità di risalita o una scarsa aerazione interna, vanno risolte anche quelle."],
-      ["L’isolante si bagna con la pioggia?", "No: il rivestimento protegge l’isolante dalla pioggia battente e l’aria nell’intercapedine lo mantiene asciutto."],
-      ["Serve se il muro ha umidità di risalita?", "La facciata ventilata aiuta l’asciugatura della parete, ma l’umidità che sale dal terreno va trattata alla base del muro con interventi specifici."],
+      ["La facciata ventilata elimina la muffa?", "Agisce sulle cause più comuni, cioè pareti fredde, condensa e pioggia battente, e aiuta il muro ad asciugarsi. Se la muffa dipende da umidità di risalita o da scarsa aerazione interna, vanno risolte anche quelle."],
+      ["L’isolante si bagna con la pioggia?", "No: le lastre fermano la pioggia battente e l’aria che scorre nell’intercapedine tiene l’isolante asciutto."],
+      ["La facciata ventilata risolve l’umidità di risalita?", "No: aiuta la parete ad asciugarsi, ma l’umidità che sale dal terreno va trattata alla base del muro con interventi specifici."],
+      ["Perché la muffa compare negli angoli?", "Perché angoli, pilastri e travi sono i punti più freddi del muro: lì il vapore della casa si trasforma in condensa. L’isolante continuo della facciata ventilata riduce questi punti freddi."],
     ],
   },
   {
     slug: "rivestimenti-facciata-ventilata-quale-scegliere",
+    bozza: true,
     titolo: "Ceramica, fibrocemento, WPC o alluminio composito: quale rivestimento scegliere",
     descrizione: "Ceramica, fibrocemento, WPC e alluminio composito a confronto per la facciata ventilata: aspetto, punti di forza e quando scegliere ciascuno.",
     data: "2026-12-28",
     categoria: "Materiali",
     foto: "composito-a.jpg",
     alt: "Facciata ventilata con pannelli di alluminio composito",
-    breve: "Per una facciata ventilata si scelgono di solito quattro rivestimenti: la ceramica (resistente, non assorbe acqua, effetto pietra, marmo, cemento, resina o tinta unita), il fibrocemento (aspetto materico e opaco), il WPC (effetto legno con poca manutenzione) e l’alluminio composito (leggero, superfici metalliche, forme e pieghe). La scelta dipende da estetica, edificio, esposizione e regole antincendio.",
+    breve: "Per una facciata ventilata si sceglie di solito tra quattro rivestimenti. La ceramica è la più resistente e non assorbe acqua (effetto pietra, marmo, cemento, resina o tinta unita). Il fibrocemento ha un aspetto materico e opaco. Il WPC dà l’effetto legno con poca manutenzione. L’alluminio composito è leggero e si piega in forme nette. La scelta dipende da estetica, edificio, esposizione e regole antincendio.",
     corpo: `
-<h2>Ceramica</h2>
-<p>Lastre in gres porcellanato o ultracompatte, anche di grande formato.</p>
-<ul>
-  <li><strong>Punti di forza</strong>: molto resistente a sole, gelo e agenti chimici, praticamente non assorbe acqua, si pulisce facilmente, non è combustibile.</li>
-  <li><strong>Finiture</strong>: effetto pietra, marmo, cemento, resina e tinta unita.</li>
-  <li><strong>Quando sceglierla</strong>: per facciate di pregio e durature, edifici pubblici, condomìni, zone molto esposte.</li>
-</ul>
+<p>Il rivestimento è la parte della facciata che si vede, ma non è solo una questione di gusto: cambia il peso sulla sottostruttura, il sistema di fissaggio, la manutenzione e, negli edifici più alti, le regole antincendio da rispettare. Ecco come orientarsi.</p>
 
-<h2>Fibrocemento</h2>
-<p>Lastre a base di cemento rinforzato con fibre, con un aspetto materico e opaco.</p>
-<ul>
-  <li><strong>Punti di forza</strong>: superfici naturali, colori e texture diversi, buona lavorabilità in cantiere, resistenza agli agenti atmosferici.</li>
-  <li><strong>Quando sceglierlo</strong>: architetture contemporanee dal linguaggio sobrio, lastre o doghe, edifici residenziali e terziari.</li>
-</ul>
+<h2>Il confronto in una tabella</h2>
+<table>
+  <tr><th></th><th>Ceramica</th><th>Fibrocemento</th><th>WPC</th><th>Alluminio composito</th></tr>
+  <tr><td>Aspetto</td><td>Pietra, marmo, cemento, resina, tinta unita</td><td>Materico, opaco</td><td>Legno</td><td>Metallico, colori pieni</td></tr>
+  <tr><td>Punto di forza</td><td>Resistenza, non assorbe acqua</td><td>Superfici naturali</td><td>Calore del legno senza verniciature</td><td>Leggerezza, pieghe e sagome</td></tr>
+  <tr><td>Manutenzione</td><td>Minima</td><td>Bassa</td><td>Bassa (pulizia)</td><td>Bassa</td></tr>
+  <tr><td>Fissaggi tipici</td><td>Incollaggio strutturale, aggancio meccanico</td><td>Aggancio meccanico, rivettatura</td><td>Aggancio meccanico, rivettatura</td><td>Aggancio meccanico</td></tr>
+  <tr><td>Ideale per</td><td>Condomìni, edifici pubblici, zone esposte</td><td>Residenziale e terziario contemporaneo</td><td>Ville, inserti, logge</td><td>Commerciale, direzionale, forme particolari</td></tr>
+</table>
 
-<h2>WPC (legno composito)</h2>
-<p>Doghe in materiale composito di fibre di legno e polimeri.</p>
-<ul>
-  <li><strong>Punti di forza</strong>: il calore estetico del legno con molta meno manutenzione rispetto al legno naturale, niente verniciature periodiche.</li>
-  <li><strong>Quando sceglierlo</strong>: ville, edifici residenziali, inserti e porzioni di facciata dove si vuole l’effetto legno.</li>
-</ul>
+<h2>Quando scegliere la ceramica?</h2>
+<p>Quando la priorità è la <strong>durata senza pensieri</strong>. Le lastre in gres porcellanato e le ultracompatte praticamente non assorbono acqua, resistono a gelo, sole, smog e agenti chimici, non sono combustibili e si puliscono facilmente. È la scelta più diffusa per condomìni ed edifici pubblici.</p>
 
-<h2>Alluminio composito</h2>
-<p>Pannelli formati da due lamiere di alluminio con un’anima interna.</p>
-<ul>
-  <li><strong>Punti di forza</strong>: leggero, piano, si piega e si sagoma (spigoli, cassette, forme particolari), ampia scelta di colori e finiture metalliche.</li>
-  <li><strong>Quando sceglierlo</strong>: edifici commerciali e direzionali, insegne integrate, architetture dalle forme nette.</li>
-  <li><strong>Da sapere</strong>: il tipo di pannello si sceglie anche in base alle regole antincendio dell’edificio.</li>
-</ul>
+<h2>Quando scegliere il fibrocemento?</h2>
+<p>Quando si vuole un’architettura <strong>sobria e contemporanea</strong>, con superfici opache e materiche, in lastre o doghe. È lavorabile in cantiere e resiste bene agli agenti atmosferici.</p>
 
-<h2>Come decidere</h2>
+<h2>Quando scegliere il WPC?</h2>
+<p>Quando si vuole l’<strong>effetto legno</strong> senza la manutenzione del legno naturale. Il WPC è un composito di fibre di legno e polimeri: non va verniciato periodicamente. Ideale per ville, inserti e porzioni di facciata.</p>
+
+<h2>Quando scegliere l’alluminio composito?</h2>
+<p>Quando servono <strong>forme nette e superfici metalliche</strong>: spigoli, cassette, sagome, insegne integrate. È leggero e piano. Il tipo di pannello va scelto anche in base alle regole antincendio dell’edificio.</p>
+
+<h2>Si possono combinare?</h2>
+<p>Sì, ed è frequente: ceramica sulle superfici principali e WPC o alluminio composito su ingressi, logge o volumi in risalto. Il progetto coordina sottostrutture e fissaggi.</p>
+
+<h2>Tre domande per decidere</h2>
 <ol>
-  <li><strong>L’aspetto che vuoi ottenere</strong>: pietra, legno, metallo o tinta unita.</li>
-  <li><strong>L’edificio</strong>: altezza, esposizione, zona (costa o entroterra), regole antincendio.</li>
-  <li><strong>La manutenzione</strong> che sei disposto a fare negli anni.</li>
+  <li><strong>Che aspetto voglio?</strong> Pietra, legno, metallo o tinta unita.</li>
+  <li><strong>Com’è l’edificio?</strong> Altezza, esposizione, costa o entroterra, regole antincendio.</li>
+  <li><strong>Quanta manutenzione accetto</strong> nei prossimi anni?</li>
 </ol>
-<p>Ogni materiale ha la sua sottostruttura e il suo sistema di fissaggio (incollaggio strutturale, aggancio meccanico o rivettatura): la scelta del rivestimento va fatta insieme al progetto della facciata.</p>
 `,
     faq: [
-      ["Qual è il rivestimento più resistente per facciata ventilata?", "La ceramica (gres porcellanato e lastre ultracompatte) è tra i più resistenti: non assorbe acqua, resiste a gelo, sole e agenti chimici e non è combustibile."],
-      ["Si possono combinare più materiali sulla stessa facciata?", "Sì: è frequente, ad esempio ceramica sulle superfici principali e WPC o alluminio composito su inserti, logge o ingressi. Il progetto coordina sottostrutture e fissaggi."],
-      ["Il WPC richiede manutenzione?", "Molta meno del legno naturale: non va verniciato periodicamente. Basta una pulizia ordinaria."],
+      ["Qual è il rivestimento più resistente per facciata ventilata?", "La ceramica (gres porcellanato e lastre ultracompatte): non assorbe acqua, resiste a gelo, sole e agenti chimici e non è combustibile."],
+      ["Si possono combinare più materiali sulla stessa facciata?", "Sì: ad esempio ceramica sulle superfici principali e WPC o alluminio composito su inserti, logge o ingressi. Il progetto coordina sottostrutture e fissaggi."],
+      ["Il WPC richiede manutenzione?", "Molta meno del legno naturale: non va verniciato periodicamente, basta una pulizia ordinaria."],
+      ["Il rivestimento cambia la sottostruttura?", "Sì: peso e formato delle lastre determinano staffe, montanti e sistema di fissaggio. Per questo il rivestimento si sceglie insieme al progetto."],
     ],
   },
 ];

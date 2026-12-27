@@ -44,3 +44,5 @@ Edifici di altri, senza marchi.
 | blog-strati-facciata.jpg | Blog: "Gres, fibrocemento, legno o composito" | https://unsplash.com/photos/Mkf99r8XimE |
 | blog-cantiere-esistente.jpg | Blog: "Facciata ventilata su un edificio esistente" | https://unsplash.com/photos/PF1zqBAdHz8 |
 | fibrocemento-d.jpg | Banner "Hai un intervento da valutare?" | https://unsplash.com/photos/zX1rJdaPX3c |
+| facciata-ventilata-effetto-camino.jpg | Blog: "Facciata ventilata e risparmio energetico" (bozza) | Immagine generata con l'intelligenza artificiale (Canva), didascalia "Immagine illustrativa" |
+| facciata-ventilata-pioggia.jpg | Blog: "Muffa e umidità sui muri" (bozza) | Immagine generata con l'intelligenza artificiale (Canva), didascalia "Immagine illustrativa" |
