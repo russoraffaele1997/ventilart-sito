@@ -38,7 +38,7 @@ printf 'User-agent: *\nAllow: /\nSitemap: https://www.ventilart.it/sitemap.xml\n
 {
   echo '<?xml version="1.0" encoding="UTF-8"?>'
   echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-  for p in "" chi-siamo metodo contatti sistema-ceramico sistema-fibrocemento sistema-wpc sistema-alluminio-composito blog $(cd mockup && ls blog/*.html | sed "s/\.html$//") privacy cookie; do
+  for p in "" chi-siamo metodo contatti sistema-ceramico sistema-fibrocemento sistema-wpc sistema-alluminio-composito facciate-ventilate-per-imprese blog $(cd mockup && ls blog/*.html | sed "s/\.html$//") privacy cookie; do
     echo "  <url><loc>https://www.ventilart.it/$p</loc></url>"
   done
   echo '</urlset>'
