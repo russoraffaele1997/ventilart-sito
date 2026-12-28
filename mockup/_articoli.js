@@ -1,6 +1,6 @@
 // ARTICOLI DEL BLOG — si scrivono qui, poi si rilancia: node mockup/_genera-blog.js
-// Ogni articolo: slug (indirizzo /blog/<slug>), titolo, descrizione (Google, max ~155 caratteri),
-// data (AAAA-MM-GG), categoria, foto (in assets/foto) + alt, breve (la "risposta breve" in alto:
+// Il blog è SENZA FOTO (scelta di Raffaele, 28/12/2026). Ogni articolo: slug (indirizzo /blog/<slug>), titolo, descrizione (Google, max ~155 caratteri),
+// data (AAAA-MM-GG), categoria, breve (la "risposta breve" in alto:
 // è il pezzo che Google e gli assistenti IA citano), corpo (HTML: h2, p, ul, ol), faq [[domanda, risposta]].
 // REGOLE: niente marchi dei produttori, niente fatti inventati, niente profili a L (montanti solo a T).
 module.exports = [
@@ -10,8 +10,6 @@ module.exports = [
     descrizione: "Cos’è una facciata ventilata, quali sono i suoi strati, come funziona l’intercapedine d’aria e quali vantaggi e limiti ha rispetto alle facciate tradizionali.",
     data: "2026-12-28",
     categoria: "Guide",
-    foto: "montaggio-secco-sottostruttura.jpg",
-    alt: "Sottostruttura in alluminio di una facciata ventilata durante il montaggio a secco",
     breve: "Una facciata ventilata è un rivestimento esterno montato a secco: le lastre sono fissate a una sottostruttura metallica ancorata al muro e restano staccate dalla parete. Tra isolante e rivestimento resta un’intercapedine d’aria che, risalendo, porta via umidità e calore. Protegge l’edificio, migliora il comfort e rinnova l’aspetto della facciata.",
     corpo: `
 <h2>Com’è fatta: gli strati, dal muro verso l’esterno</h2>
@@ -65,8 +63,6 @@ module.exports = [
     descrizione: "Facciata ventilata e cappotto termico a confronto: come sono fatti, comfort estivo, umidità, manutenzione, durata, estetica e costi. Quando conviene l’una o l’altro.",
     data: "2026-12-28",
     categoria: "Confronti",
-    foto: "hero-mano-travertino.jpg",
-    alt: "Mano su una lastra ceramica effetto travertino di una facciata ventilata",
     breve: "Il cappotto termico incolla l’isolante al muro e lo ricopre con intonaco; la facciata ventilata fissa l’isolante al muro e lo protegge con un rivestimento staccato dalla parete, lasciando un’intercapedine d’aria. Il cappotto costa meno all’inizio; la facciata ventilata offre più comfort d’estate, gestisce meglio l’umidità, dura di più e si ripara lastra per lastra.",
     corpo: `
 <h2>Come sono fatti</h2>
@@ -110,8 +106,6 @@ module.exports = [
     descrizione: "Da cosa dipende il prezzo di una facciata ventilata: rivestimento, sottostruttura, isolante, progettazione, prove di estrazione e dettagli. Come chiedere un’offerta.",
     data: "2026-12-28",
     categoria: "Costi",
-    foto: "sostituibilita-lastre-ceramiche.jpg",
-    alt: "Lastre ceramiche di una facciata ventilata fissate alla sottostruttura",
     breve: "Il prezzo di una facciata ventilata si calcola al metro quadro e dipende soprattutto dal materiale del rivestimento, dal tipo di sottostruttura e di fissaggio, dallo spessore dell’isolante e dalla complessità dell’edificio (altezza, accessi, finestre, spigoli). A questo si aggiungono progettazione esecutiva e prove di estrazione degli ancoranti. Per un prezzo affidabile servono gli elaborati di progetto e un sopralluogo.",
     corpo: `
 <h2>Le voci che compongono il prezzo</h2>
@@ -151,8 +145,6 @@ module.exports = [
     descrizione: "Come scegliere il posatore di facciate ventilate a Napoli, Salerno, Caserta, Avellino e Benevento: specializzazione, progetto, prove e squadre.",
     data: "2026-12-28",
     categoria: "Campania",
-    foto: "rivestimento-ceramico-gres.jpg",
-    alt: "Facciata ventilata in gres porcellanato su un edificio in provincia di Napoli",
     breve: "Per scegliere un posatore di facciate ventilate in Campania conviene verificare che l’impresa sia specializzata, che fornisca la progettazione esecutiva e le prove di estrazione degli ancoranti, che posi con squadre proprie e che consegni a fine lavori la documentazione dei materiali. Ventilàrt ha sede a Casoria (Napoli) e lavora in tutte le province campane.",
     corpo: `
 <h2>Cinque domande da fare prima di scegliere</h2>
@@ -192,8 +184,6 @@ module.exports = [
     descrizione: "I vantaggi reali della facciata ventilata spiegati semplici: comfort estivo, umidità, manutenzione, durata, estetica. E i casi in cui non è la scelta giusta.",
     data: "2026-12-28",
     categoria: "Guide",
-    foto: "hero-gres.jpg",
-    alt: "Edificio contemporaneo con facciata ventilata a lastre",
     breve: "La facciata ventilata conviene perché in un solo intervento isola l’edificio, protegge il muro da pioggia e sole e ne rinnova l’aspetto. Il vantaggio che la distingue da intonaco e cappotto è l’intercapedine d’aria: d’estate porta via parte del calore e tutto l’anno aiuta la parete a restare asciutta. Costa di più all’inizio, ma si ripara lastra per lastra e dura a lungo.",
     corpo: `
 <p>Chi deve rifare una facciata di solito parte da un problema preciso: intonaco che si stacca, stanze troppo calde d’estate, muffa negli angoli, un edificio che “sembra vecchio”. La facciata ventilata risponde a tutti e quattro insieme. Vediamo come, punto per punto, senza promesse esagerate.</p>
@@ -253,9 +243,6 @@ module.exports = [
     descrizione: "Come la facciata ventilata riduce i consumi: l’effetto camino contro il caldo estivo, l’isolante continuo contro le dispersioni invernali. Spiegato semplice.",
     data: "2026-12-28",
     categoria: "Guide",
-    foto: "facciata-ventilata-effetto-camino.jpg",
-    didascalia: "Immagine illustrativa",
-    alt: "Sezione di una facciata ventilata: muro, isolante, intercapedine d’aria, montanti e lastre ceramiche",
     breve: "La facciata ventilata fa risparmiare energia in due modi. D’estate l’aria nell’intercapedine si scalda, sale ed esce dall’alto (effetto camino), portando via parte del calore del sole prima che arrivi al muro. D’inverno l’isolante, posato in continuo anche su pilastri e travi, riduce dispersioni e ponti termici. Il risultato è una casa più stabile in temperatura tutto l’anno.",
     corpo: `
 <p>Quando si parla di risparmio energetico si pensa quasi sempre al riscaldamento. Ma in Campania, come in tutto il Sud, una parte importante dei consumi arriva d’estate, dai condizionatori. La facciata ventilata è uno dei pochi interventi sull’involucro che lavora bene in <strong>entrambe le stagioni</strong>.</p>
@@ -315,9 +302,6 @@ module.exports = [
     descrizione: "Perché sui muri si formano condensa e muffa e come la facciata ventilata aiuta: pioggia fermata dalle lastre, vapore smaltito dall’intercapedine, meno punti freddi.",
     data: "2026-12-28",
     categoria: "Guide",
-    foto: "facciata-ventilata-pioggia.jpg",
-    didascalia: "Immagine illustrativa",
-    alt: "Pioggia su una facciata ventilata in lastre ceramiche con l’intercapedine d’aria visibile nel giunto",
     breve: "La facciata ventilata aiuta contro umidità e muffa perché agisce sulle tre cause più comuni: ferma la pioggia battente sulle lastre, lascia uscire il vapore della casa attraverso l’intercapedine d’aria e, con l’isolante continuo, riduce i punti freddi dove il vapore diventa condensa. Non risolve invece l’umidità che sale dal terreno, che va trattata alla base del muro.",
     corpo: `
 <p>Macchie scure negli angoli, odore di chiuso, intonaco che si gonfia e si sfoglia all’esterno. Sono problemi diffusi, soprattutto negli edifici costruiti tra gli anni ’60 e ’90. Prima di capire come aiuta la facciata ventilata, conviene capire <strong>da dove arriva l’acqua</strong>.</p>
@@ -373,8 +357,6 @@ module.exports = [
     descrizione: "Ceramica, fibrocemento, WPC e alluminio composito a confronto per la facciata ventilata: aspetto, punti di forza e quando scegliere ciascuno.",
     data: "2026-12-28",
     categoria: "Materiali",
-    foto: "composito-a.jpg",
-    alt: "Facciata ventilata con pannelli di alluminio composito",
     breve: "Per una facciata ventilata si sceglie di solito tra quattro rivestimenti. La ceramica è la più resistente e non assorbe acqua (effetto pietra, marmo, cemento, resina o tinta unita). Il fibrocemento ha un aspetto materico e opaco. Il WPC dà l’effetto legno con poca manutenzione. L’alluminio composito è leggero e si piega in forme nette. La scelta dipende da estetica, edificio, esposizione e regole antincendio.",
     corpo: `
 <p>Il rivestimento è la parte della facciata che si vede, ma non è solo una questione di gusto: cambia il peso sulla sottostruttura, il sistema di fissaggio, la manutenzione e, negli edifici più alti, le regole antincendio da rispettare. Ecco come orientarsi.</p>
