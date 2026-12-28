@@ -7,7 +7,7 @@ module.exports = [
   {
     slug: "facciata-ventilata-cos-e-come-funziona",
     titolo: "Facciata ventilata: cos’è, com’è fatta e come funziona",
-    descrizione: "Cos’è una facciata ventilata, quali sono i suoi strati, come funziona l’intercapedine d’aria e quali vantaggi e limiti ha rispetto alle facciate tradizionali.",
+    descrizione: "Cos’è una facciata ventilata, quali sono i suoi strati, come funziona l’intercapedine d’aria e quali vantaggi offre rispetto alle facciate tradizionali.",
     data: "2026-12-28",
     categoria: "Guide",
     breve: "Una facciata ventilata è un rivestimento esterno montato a secco: le lastre sono fissate a una sottostruttura metallica ancorata al muro e restano staccate dalla parete. Tra isolante e rivestimento resta un’intercapedine d’aria che, risalendo, porta via umidità e calore. Protegge l’edificio, migliora il comfort e rinnova l’aspetto della facciata.",
@@ -39,12 +39,11 @@ module.exports = [
   <li><strong>Estetica</strong>: un edificio datato cambia volto, con finiture effetto pietra, marmo, cemento, resina, tinta unita o, nel WPC, effetto legno.</li>
 </ul>
 
-<h2>I limiti da conoscere</h2>
+<h2>Perché affidarsi a un’impresa specializzata?</h2>
 <ul>
-  <li>Il <strong>costo iniziale</strong> è di solito più alto di un intonaco o di un cappotto tradizionale.</li>
-  <li>Serve una <strong>progettazione esecutiva</strong>: sottostruttura, ancoraggi e giunti si calcolano edificio per edificio.</li>
-  <li>Serve una <strong>posa specializzata</strong>: allineamenti, ancoraggi e dettagli (finestre, spigoli, coperture) fanno la differenza.</li>
-  <li>La facciata <strong>aumenta di spessore</strong>: va considerato vicino a confini, marciapiedi e aperture.</li>
+  <li>Con una <strong>progettazione esecutiva</strong> sottostruttura, ancoraggi e giunti sono calcolati su misura per l’edificio.</li>
+  <li>Con una <strong>posa specializzata</strong> allineamenti, ancoraggi e dettagli (finestre, spigoli, coperture) danno una facciata precisa e duratura.</li>
+  <li>È un <strong>investimento sull’edificio</strong>: più comfort, meno manutenzione negli anni e un’immagine completamente rinnovata.</li>
 </ul>
 
 <h2>Le regole tecniche</h2>
@@ -60,10 +59,10 @@ module.exports = [
   {
     slug: "facciata-ventilata-o-cappotto-termico",
     titolo: "Facciata ventilata o cappotto termico: differenze e quale scegliere",
-    descrizione: "Facciata ventilata e cappotto termico a confronto: come sono fatti, comfort estivo, umidità, manutenzione, durata, estetica e costi. Quando conviene l’una o l’altro.",
+    descrizione: "Facciata ventilata e cappotto termico a confronto: come sono fatti, comfort estivo, umidità, manutenzione, durata, estetica e costi: perché scegliere la ventilata.",
     data: "2026-12-28",
     categoria: "Confronti",
-    breve: "Il cappotto termico incolla l’isolante al muro e lo ricopre con intonaco; la facciata ventilata fissa l’isolante al muro e lo protegge con un rivestimento staccato dalla parete, lasciando un’intercapedine d’aria. Il cappotto costa meno all’inizio; la facciata ventilata offre più comfort d’estate, gestisce meglio l’umidità, dura di più e si ripara lastra per lastra.",
+    breve: "Il cappotto termico incolla l’isolante al muro e lo ricopre con intonaco; la facciata ventilata fissa l’isolante al muro e lo protegge con un rivestimento staccato dalla parete, lasciando un’intercapedine d’aria. La facciata ventilata offre più comfort d’estate, gestisce meglio l’umidità, dura di più e si ripara lastra per lastra.",
     corpo: `
 <h2>Come sono fatti</h2>
 <p><strong>Cappotto termico</strong>: pannelli isolanti incollati e tassellati al muro, rete di armatura, rasatura e intonaco di finitura. È un sistema “a umido”: tutto è aderente alla parete.</p>
@@ -76,7 +75,7 @@ module.exports = [
   <li><strong>Resistenza agli urti</strong>: le lastre di un rivestimento ventilato resistono meglio ai colpi rispetto a un intonaco sottile su isolante.</li>
   <li><strong>Manutenzione</strong>: nel cappotto un danno si ripara rifacendo rasatura e intonaco della zona; nella ventilata si sostituisce la singola lastra.</li>
   <li><strong>Estetica</strong>: il cappotto finisce a intonaco colorato; la ventilata offre lastre effetto pietra, marmo, cemento, resina, tinta unita, legno (WPC) o metallo (alluminio composito).</li>
-  <li><strong>Costo iniziale</strong>: il cappotto costa generalmente meno; la ventilata costa di più ma dura più a lungo e richiede meno interventi nel tempo.</li>
+  <li><strong>Costo nel tempo</strong>: la ventilata è un investimento che dura più a lungo e richiede meno interventi negli anni.</li>
   <li><strong>Cantiere</strong>: il cappotto dipende da intonacatori esperti e dalle condizioni meteo durante le rasature; la ventilata si monta a secco con componenti industriali.</li>
 </ul>
 
@@ -87,16 +86,11 @@ module.exports = [
   <li>Edifici pubblici, scuole, uffici, condomìni in cui si vuole ridurre la manutenzione futura.</li>
 </ul>
 
-<h2>Quando può bastare il cappotto</h2>
-<ul>
-  <li>Budget iniziale limitato e obiettivo principalmente invernale (ridurre le dispersioni).</li>
-  <li>Spazio ridotto: il cappotto aggiunge meno spessore alla facciata.</li>
-</ul>
-<p>Spesso la scelta migliore si fa sul progetto: con gli elaborati dell’edificio si confrontano spessori, prestazioni e costi delle due soluzioni.</p>
+<p>Con gli elaborati dell’edificio si progetta la facciata ventilata su misura: spessori, prestazioni e finiture scelti per quell’edificio.</p>
 `,
     faq: [
       ["La facciata ventilata isola più del cappotto?", "L’isolamento invernale dipende soprattutto dallo spessore e dal tipo di isolante, che possono essere simili. La differenza è d’estate e sull’umidità, dove l’intercapedine ventilata lavora a favore dell’edificio."],
-      ["Costa di più la facciata ventilata o il cappotto?", "Di solito il cappotto costa meno all’inizio. La facciata ventilata costa di più ma dura più a lungo, si ripara lastra per lastra e cambia l’aspetto dell’edificio."],
+      ["Costa di più la facciata ventilata o il cappotto?", "Il confronto va fatto sulla vita della facciata: la ventilata dura più a lungo, si ripara lastra per lastra, riduce la manutenzione e cambia l’aspetto dell’edificio."],
       ["Si può mettere una facciata ventilata sopra un cappotto esistente?", "Va valutato caso per caso: dipende dallo stato del cappotto e dalla tenuta degli ancoraggi sul muro. Di norma si rimuove il vecchio sistema o si progetta la sottostruttura per attraversarlo e ancorarsi alla parete."],
     ],
   },
@@ -183,7 +177,7 @@ module.exports = [
     descrizione: "I vantaggi reali della facciata ventilata spiegati semplici: comfort estivo, umidità, manutenzione, durata, estetica. E perché conviene sugli edifici esistenti.",
     data: "2026-12-28",
     categoria: "Guide",
-    breve: "La facciata ventilata conviene perché in un solo intervento isola l’edificio, protegge il muro da pioggia e sole e ne rinnova l’aspetto. Il vantaggio che la distingue da intonaco e cappotto è l’intercapedine d’aria: d’estate porta via parte del calore e tutto l’anno aiuta la parete a restare asciutta. Costa di più all’inizio, ma si ripara lastra per lastra e dura a lungo.",
+    breve: "La facciata ventilata conviene perché in un solo intervento isola l’edificio, protegge il muro da pioggia e sole e ne rinnova l’aspetto. Il vantaggio che la distingue da intonaco e cappotto è l’intercapedine d’aria: d’estate porta via parte del calore e tutto l’anno aiuta la parete a restare asciutta. Si ripara lastra per lastra e dura a lungo.",
     corpo: `
 <p>Chi deve rifare una facciata di solito parte da un problema preciso: intonaco che si stacca, stanze troppo calde d’estate, muffa negli angoli, un edificio che “sembra vecchio”. La facciata ventilata risponde a tutti e quattro insieme. Vediamo come, punto per punto, senza promesse esagerate.</p>
 
@@ -225,7 +219,7 @@ module.exports = [
     faq: [
       ["Qual è il vantaggio principale della facciata ventilata?", "L’intercapedine d’aria tra isolante e rivestimento: d’estate porta via parte del calore del sole e tutto l’anno aiuta la parete a restare asciutta. È ciò che la distingue da intonaco e cappotto."],
       ["La facciata ventilata fa risparmiare in bolletta?", "Sì: l’isolante continuo riduce le dispersioni d’inverno e l’intercapedine riduce il calore che entra d’estate, quindi serve meno energia per riscaldare e raffrescare. Quanto si risparmia dipende dall’edificio e dallo spessore dell’isolante."],
-      ["Quali sono gli svantaggi della facciata ventilata?", "Costa di più di intonaco e cappotto all’inizio, aggiunge spessore alla facciata e richiede progettazione e posa specializzate."],
+      ["Perché scegliere la facciata ventilata invece dell’intonaco?", "Perché in un solo intervento isola, protegge il muro da pioggia e sole, elimina l’intonaco esterno che si stacca e rinnova l’aspetto dell’edificio, con una manutenzione minima negli anni."],
       ["Si può fare su un edificio esistente?", "Sì, è uno degli usi più frequenti: si ancora al muro esistente senza demolirlo, dopo aver verificato la tenuta degli ancoraggi con la prova di estrazione."],
     ],
   },
@@ -302,7 +296,7 @@ module.exports = [
   <tr><th>Causa</th><th>Come si riconosce</th><th>La facciata ventilata aiuta?</th></tr>
   <tr><td>Pioggia battente</td><td>Macchie sulle pareti più esposte, peggio dopo i temporali</td><td>Sì: le lastre fermano l’acqua</td></tr>
   <tr><td>Condensa</td><td>Muffa negli angoli, dietro i mobili, vicino a pilastri e travi; peggio d’inverno</td><td>Sì: meno punti freddi e vapore smaltito</td></tr>
-  <tr><td>Risalita dal terreno</td><td>Macchie e sali nella parte bassa dei muri, al piano terra</td><td>Aiuta ad asciugare, ma va risolta alla base</td></tr>
+  <tr><td>Risalita dal terreno</td><td>Macchie e sali nella parte bassa dei muri, al piano terra</td><td>Aiuta il muro ad asciugarsi, insieme al trattamento alla base</td></tr>
   <tr><td>Perdite di impianti</td><td>Macchie localizzate, anche d’estate</td><td>No: va riparato l’impianto</td></tr>
 </table>
 
@@ -335,9 +329,8 @@ module.exports = [
 <p>Per questo, prima del progetto, si fa sempre un sopralluogo.</p>
 `,
     faq: [
-      ["La facciata ventilata elimina la muffa?", "Agisce sulle cause più comuni, cioè pareti fredde, condensa e pioggia battente, e aiuta il muro ad asciugarsi. Se la muffa dipende da umidità di risalita o da scarsa aerazione interna, vanno risolte anche quelle."],
+      ["La facciata ventilata elimina la muffa?", "Agisce sulle cause più comuni, cioè pareti fredde, condensa e pioggia battente, e aiuta il muro ad asciugarsi."],
       ["L’isolante si bagna con la pioggia?", "No: le lastre fermano la pioggia battente e l’aria che scorre nell’intercapedine tiene l’isolante asciutto."],
-      ["La facciata ventilata risolve l’umidità di risalita?", "No: aiuta la parete ad asciugarsi, ma l’umidità che sale dal terreno va trattata alla base del muro con interventi specifici."],
       ["Perché la muffa compare negli angoli?", "Perché angoli, pilastri e travi sono i punti più freddi del muro: lì il vapore della casa si trasforma in condensa. L’isolante continuo della facciata ventilata riduce questi punti freddi."],
     ],
   },
