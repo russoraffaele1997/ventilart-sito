@@ -179,7 +179,6 @@ module.exports = [
   },
   {
     slug: "vantaggi-facciata-ventilata",
-    bozza: true,
     titolo: "Facciata ventilata: 8 vantaggi concreti (e quando non conviene)",
     descrizione: "I vantaggi reali della facciata ventilata spiegati semplici: comfort estivo, umidità, manutenzione, durata, estetica. E i casi in cui non è la scelta giusta.",
     data: "2026-12-28",
@@ -238,7 +237,6 @@ module.exports = [
   },
   {
     slug: "facciata-ventilata-risparmio-energetico",
-    bozza: true,
     titolo: "Facciata ventilata e risparmio energetico: come funziona d’estate e d’inverno",
     descrizione: "Come la facciata ventilata riduce i consumi: l’effetto camino contro il caldo estivo, l’isolante continuo contro le dispersioni invernali. Spiegato semplice.",
     data: "2026-12-28",
@@ -297,7 +295,6 @@ module.exports = [
   },
   {
     slug: "facciata-ventilata-umidita-condensa",
-    bozza: true,
     titolo: "Muffa e umidità sui muri: come aiuta la facciata ventilata",
     descrizione: "Perché sui muri si formano condensa e muffa e come la facciata ventilata aiuta: pioggia fermata dalle lastre, vapore smaltito dall’intercapedine, meno punti freddi.",
     data: "2026-12-28",
@@ -352,7 +349,6 @@ module.exports = [
   },
   {
     slug: "rivestimenti-facciata-ventilata-quale-scegliere",
-    bozza: true,
     titolo: "Ceramica, fibrocemento, WPC o alluminio composito: quale rivestimento scegliere",
     descrizione: "Ceramica, fibrocemento, WPC e alluminio composito a confronto per la facciata ventilata: aspetto, punti di forza e quando scegliere ciascuno.",
     data: "2026-12-28",
