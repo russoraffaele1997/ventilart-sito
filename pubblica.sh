@@ -33,13 +33,6 @@ cp mockup/blog/*.html pubblico/blog/
 sed -i 's#"\.\./\.\./assets/#"/assets/#g; s#href="\.\./blog/\([a-z0-9-]*\)\.html"#href="/blog/\1"#g; s#href="\.\./index\.html\#\([^"]*\)"#href="/\#\1"#g; s#href="\.\./index\.html"#href="/"#g; s#href="\.\./\([a-z0-9-]*\)\.html"#href="/\1"#g; s#<meta charset="utf-8">#<meta charset="utf-8">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">#' pubblico/blog/*.html
 sed -i 's#href="blog/\([a-z0-9-]*\)\.html"#href="/blog/\1"#g' pubblico/blog.html
 cp pubblico/index.html pubblico/404.html
-# motori di ricerca: robots.txt e mappa del sito
+# motori di ricerca: robots.txt; titoli, descrizioni, schede dati e mappa del sito li scrive mockup/_seo.js
 printf 'User-agent: *\nAllow: /\nSitemap: https://www.ventilart.it/sitemap.xml\n' > pubblico/robots.txt
-{
-  echo '<?xml version="1.0" encoding="UTF-8"?>'
-  echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-  for p in "" chi-siamo metodo contatti sistema-ceramico sistema-fibrocemento sistema-wpc sistema-alluminio-composito facciate-ventilate-per-imprese blog $(cd mockup && ls blog/*.html | sed "s/\.html$//") privacy cookie; do
-    echo "  <url><loc>https://www.ventilart.it/$p</loc></url>"
-  done
-  echo '</urlset>'
-} > pubblico/sitemap.xml
+node mockup/_seo.js

@@ -41,7 +41,7 @@ module.exports = [
 
 <h2>Perché affidarsi a un’impresa specializzata?</h2>
 <ul>
-  <li>Con una <strong>progettazione esecutiva</strong> sottostruttura, ancoraggi e giunti sono calcolati su misura per l’edificio.</li>
+  <li>Con una <a href="../facciate-ventilate-per-imprese.html"><strong>progettazione esecutiva</strong></a> sottostruttura, ancoraggi e giunti sono calcolati su misura per l’edificio.</li>
   <li>Con una <strong>posa specializzata</strong> allineamenti, ancoraggi e dettagli (finestre, spigoli, coperture) danno una facciata precisa e duratura.</li>
   <li>È un <strong>investimento sull’edificio</strong>: più comfort, meno manutenzione negli anni e un’immagine completamente rinnovata.</li>
 </ul>
@@ -154,12 +154,12 @@ module.exports = [
 <ul>
   <li><strong>Zone costiere</strong> (golfo di Napoli, costiera sorrentina e amalfitana, Cilento, litorale domizio): la salsedine richiede attenzione alla scelta di sottostruttura, viteria e accessori resistenti alla corrosione.</li>
   <li><strong>Zone interne</strong> (Irpinia, Sannio, alto Casertano): inverni più freddi, quindi spessore dell’isolante e continuità dell’isolamento contano di più.</li>
-  <li><strong>Centri urbani densi</strong> (Napoli e area metropolitana, Salerno, Caserta): accessi stretti, ponteggi su strada e vicinanza ad altri edifici vanno pianificati già in offerta.</li>
+  <li><strong>Centri urbani densi</strong> (Napoli e area metropolitana, Salerno, Caserta): accessi stretti e vicinanza ad altri edifici vanno pianificati già nel progetto.</li>
   <li><strong>Sole estivo</strong>: in tutta la regione l’intercapedine ventilata aiuta a ridurre il caldo nelle stanze esposte a sud e a ovest.</li>
 </ul>
 
 <h2>Dove lavoriamo</h2>
-<p>Ventilàrt ha sede a <strong>Casoria, in provincia di Napoli</strong>, e realizza facciate ventilate in tutte le province della Campania: <strong>Napoli, Salerno, Caserta, Avellino e Benevento</strong>, oltre che nel resto d’Italia. Progettiamo e posiamo rivestimenti in ceramica, fibrocemento, WPC e alluminio composito, con squadre interne e un unico referente dall’offerta alla consegna.</p>
+<p>Ventilàrt ha sede a <strong>Casoria, in provincia di Napoli</strong>, e realizza facciate ventilate in tutte le province della Campania: <strong>Napoli, Salerno, Caserta, Avellino e Benevento</strong>, oltre che nel resto d’Italia. Progettiamo e posiamo rivestimenti in ceramica, fibrocemento, WPC e alluminio composito, con squadre interne e un unico referente dall’offerta alla consegna. Per i cantieri di imprese di costruzioni e general contractor c’è una pagina dedicata: <a href="../facciate-ventilate-per-imprese.html">facciate ventilate per imprese</a>.</p>
 
 <h2>Come iniziare</h2>
 <p>Inviaci gli elaborati di progetto in DWG o PDF e qualche foto della facciata: prepariamo un’offerta preliminare tecnica ed economica. Sopralluogo e rilievo precedono l’offerta definitiva.</p>
