@@ -179,8 +179,8 @@ module.exports = [
   },
   {
     slug: "vantaggi-facciata-ventilata",
-    titolo: "Facciata ventilata: 8 vantaggi concreti (e quando non conviene)",
-    descrizione: "I vantaggi reali della facciata ventilata spiegati semplici: comfort estivo, umidità, manutenzione, durata, estetica. E i casi in cui non è la scelta giusta.",
+    titolo: "Facciata ventilata: 8 vantaggi concreti",
+    descrizione: "I vantaggi reali della facciata ventilata spiegati semplici: comfort estivo, umidità, manutenzione, durata, estetica. E perché conviene sugli edifici esistenti.",
     data: "2026-12-28",
     categoria: "Guide",
     breve: "La facciata ventilata conviene perché in un solo intervento isola l’edificio, protegge il muro da pioggia e sole e ne rinnova l’aspetto. Il vantaggio che la distingue da intonaco e cappotto è l’intercapedine d’aria: d’estate porta via parte del calore e tutto l’anno aiuta la parete a restare asciutta. Costa di più all’inizio, ma si ripara lastra per lastra e dura a lungo.",
@@ -211,12 +211,6 @@ module.exports = [
 <h2>8. Cambia davvero l’aspetto dell’edificio?</h2>
 <p>È spesso il motivo per cui la si sceglie. Con la ceramica si ottengono superfici effetto pietra, marmo, cemento, resina o tinta unita; con il WPC l’effetto legno; con l’alluminio composito superfici metalliche e forme nette. Un condominio anni ’70 può diventare un edificio contemporaneo.</p>
 
-<h2>Quando la facciata ventilata non conviene</h2>
-<ul>
-  <li><strong>Budget molto ridotto</strong> e obiettivo solo invernale: un cappotto tradizionale costa meno.</li>
-  <li><strong>Pochissimo spazio</strong> sul fronte (confini, marciapiedi stretti): il sistema aggiunge spessore.</li>
-  <li><strong>Muro molto degradato</strong> dove gli ancoraggi non tengono: va prima risanato il supporto.</li>
-</ul>
 
 <h2>In sintesi</h2>
 <table>
